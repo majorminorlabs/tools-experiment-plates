@@ -20,3 +20,7 @@ The [Qwen3-8B Quantization Study](https://majorminor.xyz/research/model-compress
 The canonical local study lives at `/Volumes/Research/tests/model-compression/qwen3-8b-quantization`, including raw trials, scoring, configs, results, analysis, model/runtime metadata, reproduction and editorial tooling. This repository owns the renderer. [Frozen study references](studies/README.md) preserve public evidence and release links. The local legacy study and editorial-tooling paths are compatibility symlinks; they contain no duplicated canonical data.
 
 The [Qwen3-8B Quantization Study release](https://github.com/MAJORminorStudio/experiment-plates/releases/tag/plate-001-v1.0.0) retains its original tag and frozen assets; its current description links the canonical study. Published Git history remains unchanged. Future research ownership belongs to model-compression. `SHA256SUMS` records the original release, rather than the current tool-only checkout.
+
+## Related projects
+
+[Model comparisons](https://github.com/majorminorlabs/research-model-comparisons) · [Qwen3 8B quantization](https://github.com/majorminorlabs/research-qwen3-8b-quantization) · [All projects](https://github.com/majorminorlabs/majorminorlabs)
